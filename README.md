@@ -1,5 +1,5 @@
 # 💫 Hi 👋, I'm Bhupendra Singh
-** A passionate MERN STACK Developer **
+A passionate MERN STACK Developer 
 
 Email Me 👉 ✉️ **bs4004908@gmail.com** For Collaboration/Project or Anything Else. 😊😊
 
