@@ -122,30 +122,6 @@ A full-stack blogging project featuring content creation, management and a respo
 
 </div>
 
-## 📈 GitHub Analytics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=bhupendrar1&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="GitHub stats" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhupendrar1&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" alt="Top languages" />
-
-<img width="75%" src="https://streak-stats.demolab.com?user=bhupendrar1&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=bhupendrar1&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub activity graph" />
-
-</div>
-
-## 🐍 Contribution Snake
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bhupendrar1/bhupendrar1/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bhupendrar1/bhupendrar1/output/github-contribution-grid-snake.svg" />
-    <img alt="Animated snake eating GitHub contributions" src="https://raw.githubusercontent.com/bhupendrar1/bhupendrar1/output/github-contribution-grid-snake.svg" />
-  </picture>
-</div>
-
-> The snake is generated automatically by a scheduled GitHub Actions workflow.
 
 ## 🤝 Let's Connect
 
