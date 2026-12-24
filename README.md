@@ -1,43 +1,163 @@
-# 💫 Hi 👋, I'm Bhupendra Singh
-A passionate MERN STACK Developer 
-
-Email Me 👉 ✉️ **bs4004908@gmail.com** For Collaboration/Project or Anything Else. 😊😊
-
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/16_bhupendra)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bhupendra-singh-033595379/)
-[![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/@Bhupendra1604) 
-[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:bs4004908@gmail.com) 
-
-<!-- Snake Game Repo View -->
-
 <div align="center">
-  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0f172a,50:0e7490,100:7c3aed&text=Bhupendra%20Singh&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20MERN%20Stack%20%7C%20AI%20Enthusiast&descAlignY=60&descSize=17" width="100%" alt="Bhupendra Singh banner" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1100&color=22D3EE&center=true&vCenter=true&width=800&lines=Building+scalable+web+applications;React+%7C+Node.js+%7C+Express+%7C+MongoDB;Exploring+AI+and+intelligent+systems;Turning+ideas+into+real-world+products" alt="Animated developer introduction" />
+
+<br/>
+
+<a href="https://portfolio-hazel-omega-81.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit%20Website-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/bhupendra-singh-033595379/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:hire.me.bhupendra16@gmail.com"><img src="https://img.shields.io/badge/Email-Let's%20Talk-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://github.com/bhupendrar1?tab=followers"><img src="https://img.shields.io/github/followers/bhupendrar1?label=Follow&style=for-the-badge&logo=github&color=111827" alt="GitHub followers"/></a>
+
+<img src="https://komarev.com/ghpvc/?username=bhupendrar1&label=Profile%20Views&color=0e7490&style=flat-square" alt="Profile views" />
+
 </div>
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white) ![React Hook Form](https://img.shields.io/badge/React%20Hook%20Form-%23EC5990.svg?style=for-the-badge&logo=reacthookform&logoColor=white) ![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Appwrite](https://img.shields.io/badge/Appwrite-%23FD366E.svg?style=for-the-badge&logo=appwrite&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+## 👨‍💻 About Me
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+```javascript
+const bhupendra = {
+  role: "Full Stack / MERN Developer",
+  location: "India 🇮🇳",
+  education: "B.Tech in Computer Science & Engineering · Class of 2027",
+  focus: ["Full Stack Development", "REST APIs", "AI-powered Products"],
+  currentlyLearning: ["System Design", "Cloud & DevOps", "AI/ML"],
+  openTo: ["Software Engineering Roles", "Internships", "Collaboration"],
+  motto: "Build. Learn. Improve. Repeat."
+};
+```
 
+- 🚀 I enjoy building **end-to-end applications** with clean user experiences and reliable backends.
+- 🧠 Exploring **semantic search, explainable AI and practical AI integrations**.
+- 🛠️ Interested in **backend architecture, authentication, databases and developer tooling**.
+- 🤝 Open to **software engineering opportunities, open-source projects and collaborations**.
+- 📬 Reach me at **[hire.me.bhupendra16@gmail.com](mailto:hire.me.bhupendra16@gmail.com)**.
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=bhupendrar1&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=bhupendrar1&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=bhupendrar1&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+## 🛠️ Tech Stack
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=bhupendrar1&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+<div align="center">
 
+**Languages**
 
+<img src="https://skillicons.dev/icons?i=js,ts,cpp,python,c,html,css&theme=dark" alt="Languages" />
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=bhupendrar1&limit=5&theme=dark&combine_all_yearly_contributions=true)
+**Frontend**
 
----
-[![](https://visitcount.itsvg.in/api?id=bhupendrar1&icon=0&color=0)](https://visitcount.itsvg.in)
+<img src="https://skillicons.dev/icons?i=react,redux,tailwind,bootstrap,vite&theme=dark" alt="Frontend tools" />
 
+**Backend & Databases**
 
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,postgres&theme=dark" alt="Backend and databases" />
 
+**Tools & Deployment**
 
+<img src="https://skillicons.dev/icons?i=git,github,docker,postman,vercel,netlify,aws,vscode&theme=dark" alt="Development tools" />
+
+</div>
+
+## 🌟 Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 💳 [FinLedger](https://github.com/bhupendrar1/FinLedger)
+A secure financial transaction backend built with **Node.js, Express and MongoDB**, featuring double-entry ledger concepts, JWT authentication, idempotent transactions and account balances.
+
+**Tech:** Node.js · Express · MongoDB · JWT
+
+</td>
+<td width="50%" valign="top">
+
+### 🤖 [SmartResumeAI](https://github.com/bhupendrar1/SmartResumeAI)
+An AI-assisted resume analysis platform for resume parsing, job-description matching and actionable feedback.
+
+**Tech:** React · Node.js · MongoDB · Gemini API
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🧠 [SkillGapAI](https://github.com/bhupendrar1/SkillGapAI)
+An explainable AI-based skill gap analysis project exploring semantic matching, skill taxonomy alignment and personalized learning paths.
+
+**Focus:** NLP · Sentence-BERT · Explainable AI
+
+</td>
+<td width="50%" valign="top">
+
+### ✅ [TaskFlow](https://github.com/bhupendrar1/TaskFlow)
+A full-stack task management application for organizing work with create, read, update and delete functionality.
+
+**Tech:** MERN Stack · REST API
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🎵 [TuneSphere](https://github.com/bhupendrar1/TuneSphere)
+A music platform backend with artist-oriented workflows, role-based access and media uploads.
+
+**Tech:** Node.js · Express · MongoDB · ImageKit
+
+</td>
+<td width="50%" valign="top">
+
+### 📝 [Blogs](https://github.com/bhupendrar1/Blogs)
+A full-stack blogging project featuring content creation, management and a responsive frontend.
+
+**Tech:** React · Node.js · Express · MongoDB
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+**[Explore all my repositories →](https://github.com/bhupendrar1?tab=repositories)**
+
+</div>
+
+## 📈 GitHub Analytics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=bhupendrar1&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="GitHub stats" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhupendrar1&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" alt="Top languages" />
+
+<img width="75%" src="https://streak-stats.demolab.com?user=bhupendrar1&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=bhupendrar1&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub activity graph" />
+
+</div>
+
+## 🐍 Contribution Snake
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bhupendrar1/bhupendrar1/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bhupendrar1/bhupendrar1/output/github-contribution-grid-snake.svg" />
+    <img alt="Animated snake eating GitHub contributions" src="https://raw.githubusercontent.com/bhupendrar1/bhupendrar1/output/github-contribution-grid-snake.svg" />
+  </picture>
+</div>
+
+> The snake is generated automatically by a scheduled GitHub Actions workflow.
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+I'm always interested in **building meaningful projects, learning new technologies and collaborating with other developers**.
+
+<a href="https://www.linkedin.com/in/bhupendra-singh-033595379/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://instagram.com/16_bhupendra"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+<a href="https://x.com/Bhupendra1604"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
+<a href="mailto:hire.me.bhupendra16@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:0f172a,50:0e7490,100:7c3aed" width="100%" alt="Footer wave" />
+
+</div>
